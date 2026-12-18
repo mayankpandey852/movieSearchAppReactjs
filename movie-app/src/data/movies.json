@@ -1,0 +1,105 @@
+
+[
+  {
+    "id": 1,
+    "title": "RRR",
+    "year": 2022,
+    "certificate": "UA",
+    "duration": "3hr 02min",
+    "rating": 4.5,
+    "language": "Telugu",
+    "poster": "https://www.impawards.com/intl/india/2022/posters/rrr.jpg",
+    "genres": ["Action", "Drama", "Adventure"],
+    "description": "Two legendary revolutionaries unite to fight against British colonial rule in a fictionalised tale of friendship, courage and freedom.",
+    "cast": [
+      {"name": "Ram Charan", "image": "https://i.pravatar.cc/100?img=12"},
+      {"name": "N. T. Rama Rao Jr.", "image": "https://i.pravatar.cc/100?img=13"},
+      {"name": "Alia Bhatt", "image": "https://i.pravatar.cc/100?img=47"}
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Dangal",
+    "year": 2016,
+    "certificate": "U",
+    "duration": "2hr 41min",
+    "rating": 4.6,
+    "language": "Hindi",
+    "poster": "https://www.impawards.com/intl/india/2016/posters/dangal.jpg",
+    "genres": ["Biography", "Drama", "Sports"],
+    "description": "A former wrestler trains his daughters to become world-class wrestlers while challenging traditional expectations.",
+    "cast": [
+      {"name": "Aamir Khan", "image": "https://i.pravatar.cc/100?img=11"},
+      {"name": "Fatima Sana Shaikh", "image": "https://i.pravatar.cc/100?img=44"},
+      {"name": "Sanya Malhotra", "image": "https://i.pravatar.cc/100?img=45"}
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Jawan",
+    "year": 2023,
+    "certificate": "UA",
+    "duration": "2hr 49min",
+    "rating": 4.3,
+    "language": "Hindi",
+    "poster": "https://www.impawards.com/intl/india/2023/posters/jawan.jpg",
+    "genres": ["Action", "Thriller", "Drama"],
+    "description": "A vigilante takes on corruption and injustice while confronting secrets from his past.",
+    "cast": [
+      {"name": "Shah Rukh Khan", "image": "https://i.pravatar.cc/100?img=14"},
+      {"name": "Nayanthara", "image": "https://i.pravatar.cc/100?img=49"},
+      {"name": "Vijay Sethupathi", "image": "https://i.pravatar.cc/100?img=15"}
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Drishyam",
+    "year": 2015,
+    "certificate": "U/A",
+    "duration": "2hr 43min",
+    "rating": 4.4,
+    "language": "Hindi",
+    "poster": "https://www.impawards.com/intl/india/2015/posters/drishyam.jpg",
+    "genres": ["Crime", "Mystery", "Thriller"],
+    "description": "A family man goes to extraordinary lengths to protect his family after an unexpected crime changes their lives.",
+    "cast": [
+      {"name": "Ajay Devgn", "image": "https://i.pravatar.cc/100?img=16"},
+      {"name": "Tabu", "image": "https://i.pravatar.cc/100?img=48"},
+      {"name": "Shriya Saran", "image": "https://i.pravatar.cc/100?img=46"}
+    ]
+  },
+  {
+    "id": 5,
+    "title": "K.G.F: Chapter 2",
+    "year": 2022,
+    "certificate": "UA",
+    "duration": "2hr 48min",
+    "rating": 4.4,
+    "language": "Kannada",
+    "poster": "https://picsum.photos/seed/kgfchapter2/400/600",
+    "genres": ["Action", "Crime", "Drama"],
+    "description": "Rocky rises to power in the gold mines and faces powerful enemies determined to take control of his empire.",
+    "cast": [
+      {"name": "Yash", "image": "https://i.pravatar.cc/100?img=17"},
+      {"name": "Sanjay Dutt", "image": "https://i.pravatar.cc/100?img=18"},
+      {"name": "Raveena Tandon", "image": "https://i.pravatar.cc/100?img=50"}
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Premam",
+    "year": 2015,
+    "certificate": "U",
+    "duration": "2hr 36min",
+    "rating": 4.5,
+    "language": "Malayalam",
+    "poster": "https://picsum.photos/seed/premam/400/600",
+    "genres": ["Romance", "Comedy", "Drama"],
+    "description": "George experiences three different stages of love as he grows from a young student into adulthood.",
+    "cast": [
+      {"name": "Nivin Pauly", "image": "https://i.pravatar.cc/100?img=19"},
+      {"name": "Sai Pallavi", "image": "https://i.pravatar.cc/100?img=43"},
+      {"name": "Madonna Sebastian", "image": "https://i.pravatar.cc/100?img=42"}
+    ]
+  }
+]
