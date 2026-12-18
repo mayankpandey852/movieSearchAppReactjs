@@ -1,26 +1,34 @@
 import React from 'react';
+import { useState } from 'react';
 import './App.css';
 import Card from './components/Card';
 import movies from './data/movies.json';
 
 const App = () => {
-console.log(movies);
+const [moviesList, setMoviesList] = useState(movies);
+
+  const handleLike = (movieId) => {
+    setMoviesList((currentMovies) =>
+      currentMovies.map((movie) =>
+        movie.id === movieId
+          ? { ...movie, hasLiked: !movie.hasLiked }
+          : movie
+      )
+    );
+  };
+
   return (
-    <>
-       <div className="wrapper">
-  {movies.map((movie) => (
-      <Card
-        key={movie.id}
-        title={movie.title}
-        year={movie.year}
-        certificate={movie.certificate}
-        duration={movie.duration}
-        image={movie.poster}
-      />
-    ))}
+    <div className="wrapper">
+      {moviesList.map((movie) => (
+        <Card
+          key={movie.id}
+          {...movie}
+          handleLike={() => handleLike(movie.id)}
+        />
+      ))}
     </div>
-    </>
-  )
+  );
+
 }
 
 
